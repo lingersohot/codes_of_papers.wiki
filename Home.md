@@ -1,0 +1,6 @@
+这些代码是小论文中产生的代码，在大论文撰写的过程中还会用到，所以现在这里进行注释.
+clmw.py是在小论文damw中用来证实交叉层mw算法会达到一个固定的延迟值的。
+neely.py是在小论文damw中用来证实交叉层hol-delay-based mw算法会达到一个固定的延迟值的。
+ins1.py是在小论文damw中用来证明四个算法（damw，mw，hol-mw, maxrate)的动态session稳定性的。
+througputof4alg1.py是用来在damw论文中模拟四种算法的吞吐性能的。
+kanddelay_binomal.py是用来在damw论文中模拟K的影响的。
